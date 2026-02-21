@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Selamat Ulang Tahun ❤️</title>
+
+<style>
+
+body{
+margin:0;
+background:linear-gradient(pink,white);
+font-family:Arial;
+text-align:center;
+overflow:hidden;
+}
+
+h1{
+margin-top:120px;
+font-size:40px;
+color:red;
+animation:besar 2s infinite alternate;
+}
+
+@keyframes besar{
+from{transform:scale(1);}
+to{transform:scale(1.2);}
+}
+
+p{
+font-size:22px;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+background:red;
+color:white;
+border:none;
+border-radius:10px;
+}
+
+.balon{
+position:absolute;
+bottom:-100px;
+font-size:40px;
+animation:naik 8s linear infinite;
+}
+
+@keyframes naik{
+from{transform:translateY(0);}
+to{transform:translateY(-120vh);}
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🎉 Selamat Ulang Tahun Sayang 🎂</h1>
+
+<p>Semoga panjang umur ❤️ sehat selalu ❤️</p>
+
+<button onclick="kejutan()">Klik Kejutan ❤️</button>
+
+<audio autoplay loop>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<div class="balon" style="left:10%">🎈</div>
+<div class="balon" style="left:30%">🎈</div>
+<div class="balon" style="left:60%">🎈</div>
+<div class="balon" style="left:80%">🎈</div>
+
+<script>
+
+function kejutan(){
+alert("Aku sayang kamu ❤️ Semoga selalu bahagia 😊");
+}
+
+</script>
+
+</body>
+  </html>
